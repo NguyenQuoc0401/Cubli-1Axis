@@ -1,0 +1,27 @@
+# MATLAB / Simulink build & cache artifacts
+slprj/
+*_ert_rtw/
+*_rtt/
+*.slxc
+*.autosave
+*.mexw64
+*.mexa64
+*.mat
+codegen/
+
+# Compiled binaries & intermediate objects
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+*.dep
+*.rsp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.bak
+.vscode/
